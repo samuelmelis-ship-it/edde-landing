@@ -17,6 +17,7 @@ export default function Header() {
         </a>
         <nav className="hidden items-center gap-8 text-sm text-white/70 md:flex">
           <a href="#gallery" className="hover:text-white">Gallery</a>
+          <a href="#how-it-works" className="hover:text-white">How it works</a>
           <a href="#features" className="hover:text-white">Features</a>
           <a href="#pricing" className="hover:text-white">Pricing</a>
         </nav>
