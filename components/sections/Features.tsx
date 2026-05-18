@@ -8,7 +8,7 @@ const features = [
     num: "01",
     title: "Train once.\nRecreate forever.",
     sub: "Upload 5–10 photos. Your AI model is trained in minutes and lives in your account — ready to generate any look, any time, without another shoot.",
-    gradientFrom: "from-violet-500/15",
+    gradientFrom: "from-[#8d44ed]/15",
   },
   {
     num: "02",
@@ -20,13 +20,13 @@ const features = [
     num: "03",
     title: "No photoshoot.\nNo studio.",
     sub: "Turn a casual selfie into a cinematic portrait, a magazine cover, or a fantasy character — without leaving your couch.",
-    gradientFrom: "from-amber-500/15",
+    gradientFrom: "from-[#7e3ce8]/15",
   },
   {
     num: "04",
     title: "30 seconds\nper image.",
     sub: "Type a prompt, pick a style, hit generate. Your photo is ready to download and share before you finish your coffee.",
-    gradientFrom: "from-violet-500/15",
+    gradientFrom: "from-[#a454f5]/15",
   },
 ];
 

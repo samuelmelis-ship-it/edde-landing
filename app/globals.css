@@ -9,8 +9,8 @@
 
 html,
 body {
-  background-color: #08080d;
-  color: #f5f3ee;
+  background-color: #0a0712;
+  color: #c9c6cf;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -32,7 +32,7 @@ body::before {
 
 /* Gradient text helper used in section headings. */
 .text-edde-gradient {
-  background: linear-gradient(135deg, #c4b5fd 0%, #f9a8d4 50%, #fcd34d 100%);
+  background: linear-gradient(135deg, #c9c6cf 0%, #a454f5 50%, #8d44ed 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -45,15 +45,15 @@ body::before {
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #0d0d14;
+  background: #160b29;
 }
 ::-webkit-scrollbar-thumb {
-  background: #262635;
+  background: #1c0d34;
   border-radius: 999px;
 }
 
 /* Selection color */
 ::selection {
-  background: rgba(236, 72, 153, 0.4);
+  background: rgba(141, 68, 237, 0.4);
   color: #fff;
 }

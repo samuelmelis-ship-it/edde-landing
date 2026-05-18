@@ -44,7 +44,7 @@ export default function CreationsWall() {
   return (
     <section className="relative overflow-hidden py-24 sm:py-32">
       {/* Distinct section atmosphere */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-violet-500/[0.05] via-transparent to-magenta/[0.05]" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#8d44ed]/[0.05] via-transparent to-magenta/[0.05]" />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
 
       {/* Header */}

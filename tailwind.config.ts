@@ -8,28 +8,32 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Edde palette — dark base with violet/magenta "AI magic" accents.
-        // Easy to retune from a single source of truth.
         ink: {
-          900: "#08080d",
-          800: "#0d0d14",
-          700: "#13131c",
-          600: "#1c1c28",
-          500: "#262635",
+          900: "#0a0712",
+          800: "#160b29",
+          700: "#160b2b",
+          600: "#170c2c",
+          500: "#1c0d34",
         },
         violet: {
-          DEFAULT: "#8b5cf6",
-          deep: "#6d28d9",
-          glow: "#a855f7",
+          DEFAULT: "#8d44ed",
+          deep: "#7e3ce8",
+          glow: "#a454f5",
         },
         magenta: {
-          DEFAULT: "#ec4899",
-          deep: "#db2777",
+          DEFAULT: "#8d44ed",
+          deep: "#7e3ce8",
         },
         amber: {
-          DEFAULT: "#f59e0b",
+          DEFAULT: "#8d44ed",
         },
-        cream: "#f5f3ee",
+        brand: {
+          text: {
+            dark: "#08070f",
+            light: "#c9c6cf",
+            accent: "#5c2987",
+          },
+        },
       },
       fontFamily: {
         display: ["var(--font-display)", "ui-serif", "Georgia", "serif"],
@@ -37,11 +41,11 @@ const config: Config = {
       },
       backgroundImage: {
         "edde-gradient":
-          "linear-gradient(135deg, #6d28d9 0%, #ec4899 50%, #f59e0b 100%)",
+          "linear-gradient(135deg, #7e3ce8 0%, #8d44ed 50%, #a454f5 100%)",
         "edde-radial":
-          "radial-gradient(ellipse at top, rgba(139, 92, 246, 0.25), transparent 60%)",
+          "radial-gradient(ellipse at top, rgba(141, 68, 237, 0.25), transparent 60%)",
         "edde-mesh":
-          "radial-gradient(at 20% 20%, rgba(139, 92, 246, 0.35) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(236, 72, 153, 0.25) 0px, transparent 50%), radial-gradient(at 50% 100%, rgba(245, 158, 11, 0.15) 0px, transparent 50%)",
+          "radial-gradient(at 20% 20%, rgba(141, 68, 237, 0.35) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(164, 84, 245, 0.25) 0px, transparent 50%), radial-gradient(at 50% 100%, rgba(126, 60, 232, 0.15) 0px, transparent 50%)",
       },
       animation: {
         "drift-slow": "drift 22s ease-in-out infinite",
